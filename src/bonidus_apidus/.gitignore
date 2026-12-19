@@ -1,6 +1,7 @@
 # Miscellaneous
 *.env
 .env
+GOOGLE_PLAY_ADS_CHECKLIST.md
 *.class
 *.log
 *.pyc
